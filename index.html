@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Terabox Downloader</title>
+</head>
+<body>
+  <h2>Terabox Downloader</h2>
+  <input type="text" id="link" placeholder="Paste link">
+  <button onclick="download()">Download</button>
+
+  <script>
+    function download() {
+      let url = document.getElementById("link").value;
+      window.open("https://your-backend-url/download?url=" + url);
+    }
+  </script>
+</body>
+</html>
